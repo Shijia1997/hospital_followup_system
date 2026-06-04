@@ -1,0 +1,4 @@
+html, body, #root { height: 100%; margin: 0; }
+body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", sans-serif; background: #f5f7fa; }
+.page-shell { min-height: 100vh; }
+.tag-row > .ant-tag { margin-bottom: 4px; }
